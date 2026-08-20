@@ -1,0 +1,12 @@
+# Private source material — must never reach a public repo
+1-Website_Data/
+data/
+objective.txt
+assets/
+
+# Local publish root (symlinks back into the repo root)
+_site/
+
+# macOS noise
+.DS_Store
+**/.DS_Store
